@@ -1,0 +1,30 @@
+{
+  "training_rows": 4800,
+  "missing_values": {
+    "age": 0,
+    "weight": 101,
+    "height": 0,
+    "income_lpa": 95,
+    "smoker": 0,
+    "city": 97,
+    "occupation": 0,
+    "premium_category": 0
+  },
+  "class_counts": {
+    "Medium": 1671,
+    "High": 1575,
+    "Low": 1554
+  },
+  "iqr_outlier_counts": {
+    "age": 0,
+    "bmi": 21,
+    "income_lpa": 300
+  },
+  "outlier_policy": "Flag only; retain plausible synthetic extremes. No test-derived clipping.",
+  "missing_policy": "Median numeric imputation fitted independently within each CV fold; explicit unknown categories.",
+  "raw_rows": 6030,
+  "clean_rows": 6000,
+  "duplicate_rows_removed": 30,
+  "test_rows": 1200,
+  "train_test_row_overlap": 0
+}

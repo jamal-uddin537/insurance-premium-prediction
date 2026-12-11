@@ -1,0 +1,129 @@
+{
+  "model_version": "1.0.0-demo",
+  "estimator": "Logistic Regression",
+  "dataset_kind": "synthetic_demonstration",
+  "dataset_sha256": "75886a559f80d4117d61edca6bbbccb5100bc18bdadf5b1a548f74be987a794f",
+  "pipeline_sha256": "9ac5f5d86629e8e137801d0d1fe69c98288e7f69c1cfa2af1fc65b3ee370dcee",
+  "seed": 42,
+  "created_at_utc": "2026-12-11T10:47:48.312154+00:00",
+  "input_features": [
+    "age",
+    "weight",
+    "height",
+    "income_lpa",
+    "smoker",
+    "city",
+    "occupation"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "selection_metric": "5-fold training CV macro-F1",
+  "feature_rules_version": "1.0.0-demo",
+  "test_metrics": {
+    "accuracy": 0.6775,
+    "precision_macro": 0.6822970655284596,
+    "recall_macro": 0.6800035480162783,
+    "f1_macro": 0.681061503082805
+  },
+  "dummy_test_metrics": {
+    "accuracy": 0.34833333333333333,
+    "precision_macro": 0.11611111111111111,
+    "recall_macro": 0.3333333333333333,
+    "f1_macro": 0.1722290894107952
+  },
+  "test_f1_macro_bootstrap_95_interval": [
+    0.6539647126453318,
+    0.7051944048250126
+  ],
+  "train_rows": 4800,
+  "test_rows": 1200,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "joblib": "1.6.0",
+    "pydantic": "2.14.4",
+    "fastapi": "0.167.0"
+  },
+  "candidate_parameters": {
+    "Logistic Regression": {
+      "C": "deprecated",
+      "alpha": 1.0,
+      "class_weight": null,
+      "dual": "deprecated",
+      "fit_intercept": true,
+      "intercept_scaling": "deprecated",
+      "l1_ratio": 0.0,
+      "max_iter": 2000,
+      "random_state": 42,
+      "solver": "auto",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "Decision Tree": {
+      "categorical_features": null,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 6,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 20,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    },
+    "Random Forest": {
+      "bootstrap": true,
+      "categorical_features": null,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 10,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 150,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "Gradient Boosting": {
+      "ccp_alpha": 0.0,
+      "criterion": "deprecated",
+      "init": null,
+      "learning_rate": 0.05,
+      "loss": "log_loss",
+      "max_depth": 2,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 100,
+      "n_iter_no_change": null,
+      "random_state": 42,
+      "subsample": 1.0,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "limitation": "Educational synthetic-label classifier. No real premium or underwriting validity; probabilities are uncalibrated model scores."
+}

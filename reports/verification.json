@@ -1,0 +1,24 @@
+{
+  "reproduction": "CV comparison, held-out metrics and example probabilities exactly matched",
+  "http_checks": {
+    "/": 200,
+    "/health": 200,
+    "/model-info": 200,
+    "/docs": 200,
+    "/openapi.json": 200,
+    "POST /predict valid": 200,
+    "POST /predict invalid": 422,
+    "POST /predict missing": 422
+  },
+  "actual_prediction": {
+    "predicted_category": "Low",
+    "probabilities": {
+      "Low": 0.7255863179731655,
+      "Medium": 0.26259475626054873,
+      "High": 0.011818925766285739
+    },
+    "model_version": "1.0.0-demo",
+    "dataset_kind": "synthetic_demonstration",
+    "warning": "Educational synthetic-label classifier. No real premium or underwriting validity; probabilities are uncalibrated model scores."
+  }
+}

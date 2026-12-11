@@ -1,0 +1,9 @@
+{
+  "age": 35,
+  "weight": 72,
+  "height": 1.75,
+  "income_lpa": 12,
+  "smoker": false,
+  "city": "Pune",
+  "occupation": "private_job"
+}
